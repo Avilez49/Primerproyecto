@@ -14,8 +14,8 @@ class HomeController extends Controller
         $datos["descripcion_about"]="Empresa dedicada al desarrollo de software a la medida de sus clientes";
         $datos["texto_ejemplo"]="Aquí va la descripción del texto de ejemplo";
 
-        $usuarios=new Pagina();
-        $datos["listadousuarios"]=$usuarios->ObtenerListados();
+        //$usuarios=new Pagina();
+        //$datos["listadousuarios"]=$usuarios->ObtenerListados();
         return view('empresa',$datos);
     }
 
